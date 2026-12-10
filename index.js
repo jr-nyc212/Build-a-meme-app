@@ -170,12 +170,9 @@ const catsData = [
 ]
 
 function getEmotionsArray(cats){
-/*
-Challenge:
-1. Set up a "for of" in getEmotionsArray to iterate 
-   over the data.
-2. For now, just log out each cat object individually.
-*/
+    for (const cat of cats) {
+        console.log(cat)
+    }
 }
 
 getEmotionsArray(catsData)

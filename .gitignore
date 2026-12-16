@@ -1,0 +1,10 @@
+node_modules
+dist
+.netlify
+.DS_Store
+
+# Local AI tooling and notes
+AGENTS.md
+.claude/
+PROGRESS.md
+HISTORY.md

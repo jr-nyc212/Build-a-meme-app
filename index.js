@@ -171,7 +171,9 @@ const catsData = [
 
 function getEmotionsArray(cats){
     for (const cat of cats) {
-        console.log(cat)
+        for (let emotion of cat.emotionTags) {
+            console.log(emotion)
+        }
     }
 }
 
